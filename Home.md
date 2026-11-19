@@ -1,5 +1,3 @@
-## AI Chatbot
-
 AI Chatbot places an AI Assistants conversation on a page. Each block placement
 has its own selected assistant, transcript, and pending approvals.
 
